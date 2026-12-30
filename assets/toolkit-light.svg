@@ -3,9 +3,9 @@
   <desc id="desc">Language icons for C, HTML, CSS, JavaScript, Python, and Shell, plus tool icons for Git, GitHub, and Make.</desc>
   <defs>
     <style>
-      .label { font: 12px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #27354B; }
-      .mark { font: 700 15px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #007F75; }
-      .group { font: 10px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #53617A; letter-spacing: 1.5px; }
+      .label { font: 14px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #27354B; }
+      .mark { font: 700 16px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #007F75; }
+      .group { font: 11px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #53617A; letter-spacing: 1.5px; }
       .tile { fill: #F7F9FC; stroke: #CCD6E5; }
     </style>
   </defs>

@@ -5,32 +5,32 @@
   <rect x="12" y="14" width="120" height="76" rx="10" fill="#121C31" stroke="#28354D"/>
   <rect x="150" y="14" width="120" height="76" rx="10" fill="#121C31" stroke="#28354D"/>
   <rect x="288" y="14" width="120" height="76" rx="10" fill="#121C31" stroke="#28354D"/>
-  <text x="22" y="39" fill="#94A3BB" font-size="10" letter-spacing=".8">PUBLIC REPOS</text>
+  <text x="22" y="39" fill="#94A3BB" font-size="11" letter-spacing=".5">PUBLIC REPOS</text>
   <text x="22" y="71" fill="#F7F9FC" font-size="23" font-weight="700">10</text>
-  <text x="160" y="39" fill="#94A3BB" font-size="10" letter-spacing=".8">MOST USED</text>
+  <text x="160" y="39" fill="#94A3BB" font-size="11" letter-spacing=".5">MOST USED</text>
   <text x="160" y="71" fill="#32D6C5" font-size="17" font-weight="700">C</text>
-  <text x="298" y="39" fill="#94A3BB" font-size="10" letter-spacing=".8">PUBLIC STREAK</text>
+  <text x="298" y="39" fill="#94A3BB" font-size="10" letter-spacing=".3">PUBLIC STREAK</text>
   <text x="298" y="71" fill="#9370FF" font-size="17" font-weight="700">0 days</text>
-  <text x="18" y="124" fill="#94A3BB" font-size="10" letter-spacing="1">LANGUAGE MIX · PUBLIC REPOSITORIES</text>
-  <text x="18" y="156" fill="#F7F9FC" font-size="12">C</text>
+  <text x="18" y="124" fill="#94A3BB" font-size="12" letter-spacing=".7">LANGUAGE MIX · PUBLIC REPOSITORIES</text>
+  <text x="18" y="156" fill="#F7F9FC" font-size="14">C</text>
 <rect x="100" y="143" width="230" height="10" rx="5" fill="#26334A"/>
 <rect x="100" y="143" width="131" height="10" rx="5" fill="#32D6C5"/>
-<text x="341" y="156" fill="#94A3BB" font-size="11">57%</text>
-  <text x="18" y="188" fill="#F7F9FC" font-size="12">HTML</text>
+<text x="341" y="156" fill="#94A3BB" font-size="13">57%</text>
+  <text x="18" y="188" fill="#F7F9FC" font-size="14">HTML</text>
 <rect x="100" y="175" width="230" height="10" rx="5" fill="#26334A"/>
 <rect x="100" y="175" width="48" height="10" rx="5" fill="#9370FF"/>
-<text x="341" y="188" fill="#94A3BB" font-size="11">21%</text>
-  <text x="18" y="220" fill="#F7F9FC" font-size="12">CSS</text>
+<text x="341" y="188" fill="#94A3BB" font-size="13">21%</text>
+  <text x="18" y="220" fill="#F7F9FC" font-size="14">CSS</text>
 <rect x="100" y="207" width="230" height="10" rx="5" fill="#26334A"/>
 <rect x="100" y="207" width="23" height="10" rx="5" fill="#32D6C5"/>
-<text x="341" y="220" fill="#94A3BB" font-size="11">10%</text>
-  <text x="18" y="252" fill="#F7F9FC" font-size="12">JavaScript</text>
+<text x="341" y="220" fill="#94A3BB" font-size="13">10%</text>
+  <text x="18" y="252" fill="#F7F9FC" font-size="14">JavaScript</text>
 <rect x="100" y="239" width="230" height="10" rx="5" fill="#26334A"/>
 <rect x="100" y="239" width="14" height="10" rx="5" fill="#9370FF"/>
-<text x="341" y="252" fill="#94A3BB" font-size="11">6%</text>
-  <text x="18" y="284" fill="#F7F9FC" font-size="12">Python</text>
+<text x="341" y="252" fill="#94A3BB" font-size="13">6%</text>
+  <text x="18" y="284" fill="#F7F9FC" font-size="14">Python</text>
 <rect x="100" y="271" width="230" height="10" rx="5" fill="#26334A"/>
 <rect x="100" y="271" width="12" height="10" rx="5" fill="#32D6C5"/>
-<text x="341" y="284" fill="#94A3BB" font-size="11">5%</text>
-  <text x="18" y="321" fill="#94A3BB" font-size="9">Repository language data · streak from public events</text>
+<text x="341" y="284" fill="#94A3BB" font-size="13">5%</text>
+  <text x="18" y="321" fill="#94A3BB" font-size="10">Repository language data · streak from public events</text>
 </svg>

@@ -134,10 +134,10 @@ function buildStatsSvg({ repoCount, languages, streak, theme }) {
     const width = Math.max(2, Math.round((percent / 100) * 230));
     const color = index % 2 === 0 ? colors.cyan : colors.violet;
     return [
-      `<text x="18" y="${y + 4}" fill="${colors.text}" font-size="12">${escapeXml(name)}</text>`,
+      `<text x="18" y="${y + 4}" fill="${colors.text}" font-size="14">${escapeXml(name)}</text>`,
       `<rect x="100" y="${y - 9}" width="230" height="10" rx="5" fill="${colors.track}"/>`,
       `<rect x="100" y="${y - 9}" width="${width}" height="10" rx="5" fill="${color}"/>`,
-      `<text x="341" y="${y + 4}" fill="${colors.muted}" font-size="11">${percent}%</text>`,
+      `<text x="341" y="${y + 4}" fill="${colors.muted}" font-size="13">${percent}%</text>`,
     ].join("\n");
   });
   const language = sorted[0]?.[0] ?? "—";
@@ -149,15 +149,15 @@ function buildStatsSvg({ repoCount, languages, streak, theme }) {
   <rect x="12" y="14" width="120" height="76" rx="10" fill="${colors.card}" stroke="${colors.border}"/>
   <rect x="150" y="14" width="120" height="76" rx="10" fill="${colors.card}" stroke="${colors.border}"/>
   <rect x="288" y="14" width="120" height="76" rx="10" fill="${colors.card}" stroke="${colors.border}"/>
-  <text x="22" y="39" fill="${colors.muted}" font-size="10" letter-spacing=".8">PUBLIC REPOS</text>
+  <text x="22" y="39" fill="${colors.muted}" font-size="11" letter-spacing=".5">PUBLIC REPOS</text>
   <text x="22" y="71" fill="${colors.text}" font-size="23" font-weight="700">${repoCount}</text>
-  <text x="160" y="39" fill="${colors.muted}" font-size="10" letter-spacing=".8">MOST USED</text>
+  <text x="160" y="39" fill="${colors.muted}" font-size="11" letter-spacing=".5">MOST USED</text>
   <text x="160" y="71" fill="${colors.cyan}" font-size="17" font-weight="700">${escapeXml(language)}</text>
-  <text x="298" y="39" fill="${colors.muted}" font-size="10" letter-spacing=".8">PUBLIC STREAK</text>
+  <text x="298" y="39" fill="${colors.muted}" font-size="10" letter-spacing=".3">PUBLIC STREAK</text>
   <text x="298" y="71" fill="${colors.violet}" font-size="17" font-weight="700">${streak} days</text>
-  <text x="18" y="124" fill="${colors.muted}" font-size="10" letter-spacing="1">LANGUAGE MIX · PUBLIC REPOSITORIES</text>
+  <text x="18" y="124" fill="${colors.muted}" font-size="12" letter-spacing=".7">LANGUAGE MIX · PUBLIC REPOSITORIES</text>
   ${bars.join("\n  ")}
-  <text x="18" y="321" fill="${colors.muted}" font-size="9">Repository language data · streak from public events</text>
+  <text x="18" y="321" fill="${colors.muted}" font-size="10">Repository language data · streak from public events</text>
 </svg>`;
 }
 

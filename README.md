@@ -33,9 +33,15 @@ struct developer {
 
 static const struct developer me = {
     .handle = "D-Boryey",
-    .languages = {"C", "HTML", "CSS", "JavaScript", "Python", "Shell"},
+    .languages = {
+        "C", "HTML", "CSS",
+        "JavaScript", "Python", "Shell"
+    },
     .tools = {"Git", "GitHub", "Make"},
-    .featured_projects = {"push_swap", "Libft", "Etch-a-Sketch"}
+    .featured_projects = {
+        "push_swap", "Libft",
+        "Etch-a-Sketch"
+    }
 };
 ```
 
