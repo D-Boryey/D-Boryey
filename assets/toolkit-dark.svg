@@ -1,28 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="258" viewBox="0 0 600 258" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="194" viewBox="0 0 420 194" role="img" aria-labelledby="title desc">
   <title id="title">Languages and tools</title>
   <desc id="desc">Language icons for C, HTML, CSS, JavaScript, Python, and Shell, plus tool icons for Git, GitHub, and Make.</desc>
   <defs>
     <style>
-      .label { font: 14px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #D9E2F2; }
-      .mark { font: 700 18px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #32D6C5; }
-      .group { font: 11px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #94A3BB; letter-spacing: 1.5px; }
+      .label { font: 12px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #D9E2F2; }
+      .mark { font: 700 15px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #32D6C5; }
+      .group { font: 10px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #94A3BB; letter-spacing: 1.5px; }
       .tile { fill: #121C31; stroke: #33425D; }
     </style>
   </defs>
-  <rect width="600" height="258" rx="16" fill="#0B1220"/>
-  <text class="group" x="16" y="22">LANGUAGES</text>
-  <g transform="translate(16 30)">
-    <g transform="translate(0 0)"><rect class="tile" width="180" height="54" rx="10"/><text class="mark" x="14" y="35">C</text><text class="label" x="52" y="35">C</text></g>
-    <g transform="translate(194 0)"><rect class="tile" width="180" height="54" rx="10"/><text class="mark" x="14" y="35">&lt;/&gt;</text><text class="label" x="62" y="35">HTML</text></g>
-    <g transform="translate(388 0)"><rect class="tile" width="180" height="54" rx="10"/><text class="mark" x="14" y="35">#</text><text class="label" x="52" y="35">CSS</text></g>
-    <g transform="translate(0 62)"><rect class="tile" width="180" height="54" rx="10"/><text class="mark" x="14" y="35">JS</text><text class="label" x="52" y="35">JavaScript</text></g>
-    <g transform="translate(194 62)"><rect class="tile" width="180" height="54" rx="10"/><text class="mark" x="14" y="35">Py</text><text class="label" x="52" y="35">Python</text></g>
-    <g transform="translate(388 62)"><rect class="tile" width="180" height="54" rx="10"/><text class="mark" x="14" y="35">&gt;_</text><text class="label" x="52" y="35">Shell</text></g>
+  <rect width="420" height="194" rx="16" fill="#0B1220"/>
+  <text class="group" x="12" y="17">LANGUAGES</text>
+  <g transform="translate(10 23)">
+    <g transform="translate(0 0)"><rect class="tile" width="126" height="44" rx="8"/><text class="mark" x="10" y="29">C</text><text class="label" x="42" y="29">C</text></g>
+    <g transform="translate(134 0)"><rect class="tile" width="126" height="44" rx="8"/><text class="mark" x="10" y="29">&lt;/&gt;</text><text class="label" x="48" y="29">HTML</text></g>
+    <g transform="translate(268 0)"><rect class="tile" width="126" height="44" rx="8"/><text class="mark" x="10" y="29">#</text><text class="label" x="42" y="29">CSS</text></g>
+    <g transform="translate(0 50)"><rect class="tile" width="126" height="44" rx="8"/><text class="mark" x="10" y="29">JS</text><text class="label" x="42" y="29">JavaScript</text></g>
+    <g transform="translate(134 50)"><rect class="tile" width="126" height="44" rx="8"/><text class="mark" x="10" y="29">Py</text><text class="label" x="42" y="29">Python</text></g>
+    <g transform="translate(268 50)"><rect class="tile" width="126" height="44" rx="8"/><text class="mark" x="10" y="29">&gt;_</text><text class="label" x="42" y="29">Shell</text></g>
   </g>
-  <text class="group" x="16" y="166">TOOLS</text>
-  <g transform="translate(16 174)">
-    <g transform="translate(0 0)"><rect class="tile" width="180" height="54" rx="10"/><text class="mark" x="14" y="35">G</text><text class="label" x="52" y="35">Git</text></g>
-    <g transform="translate(194 0)"><rect class="tile" width="180" height="54" rx="10"/><text class="mark" x="14" y="35">GH</text><text class="label" x="52" y="35">GitHub</text></g>
-    <g transform="translate(388 0)"><rect class="tile" width="180" height="54" rx="10"/><text class="mark" x="14" y="35">M</text><text class="label" x="52" y="35">Make</text></g>
+  <text class="group" x="12" y="128">TOOLS</text>
+  <g transform="translate(10 134)">
+    <g transform="translate(0 0)"><rect class="tile" width="126" height="44" rx="8"/><text class="mark" x="10" y="29">G</text><text class="label" x="42" y="29">Git</text></g>
+    <g transform="translate(134 0)"><rect class="tile" width="126" height="44" rx="8"/><text class="mark" x="10" y="29">GH</text><text class="label" x="42" y="29">GitHub</text></g>
+    <g transform="translate(268 0)"><rect class="tile" width="126" height="44" rx="8"/><text class="mark" x="10" y="29">M</text><text class="label" x="42" y="29">Make</text></g>
   </g>
 </svg>

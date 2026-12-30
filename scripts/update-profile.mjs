@@ -129,35 +129,35 @@ function buildStatsSvg({ repoCount, languages, streak, theme }) {
     .slice(0, 5);
   const total = Object.values(languages).reduce((sum, bytes) => sum + bytes, 0) || 1;
   const bars = sorted.map(([name, bytes], index) => {
-    const y = 180 + index * 33;
+    const y = 152 + index * 32;
     const percent = Math.round((bytes / total) * 100);
-    const width = Math.max(2, Math.round((percent / 100) * 350));
+    const width = Math.max(2, Math.round((percent / 100) * 230));
     const color = index % 2 === 0 ? colors.cyan : colors.violet;
     return [
-      `<text x="24" y="${y + 4}" fill="${colors.text}" font-size="14">${escapeXml(name)}</text>`,
-      `<rect x="140" y="${y - 10}" width="350" height="11" rx="5.5" fill="${colors.track}"/>`,
-      `<rect x="140" y="${y - 10}" width="${width}" height="11" rx="5.5" fill="${color}"/>`,
-      `<text x="510" y="${y + 4}" fill="${colors.muted}" font-size="13">${percent}%</text>`,
+      `<text x="18" y="${y + 4}" fill="${colors.text}" font-size="12">${escapeXml(name)}</text>`,
+      `<rect x="100" y="${y - 9}" width="230" height="10" rx="5" fill="${colors.track}"/>`,
+      `<rect x="100" y="${y - 9}" width="${width}" height="10" rx="5" fill="${color}"/>`,
+      `<text x="341" y="${y + 4}" fill="${colors.muted}" font-size="11">${percent}%</text>`,
     ].join("\n");
   });
   const language = sorted[0]?.[0] ?? "—";
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="372" viewBox="0 0 600 372" role="img" aria-labelledby="title desc">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="420" height="340" viewBox="0 0 420 340" role="img" aria-labelledby="title desc">
   <title id="title">GitHub profile stats</title>
   <desc id="desc">${repoCount} public repositories. Most-used language: ${escapeXml(language)}. Current public activity streak: ${streak} days.</desc>
-  <rect x="1" y="1" width="598" height="370" rx="16" fill="${colors.bg}" stroke="${colors.border}"/>
-  <rect x="18" y="18" width="178" height="92" rx="12" fill="${colors.card}" stroke="${colors.border}"/>
-  <rect x="211" y="18" width="178" height="92" rx="12" fill="${colors.card}" stroke="${colors.border}"/>
-  <rect x="404" y="18" width="178" height="92" rx="12" fill="${colors.card}" stroke="${colors.border}"/>
-  <text x="31" y="45" fill="${colors.muted}" font-size="11" letter-spacing="1.1">PUBLIC REPOS</text>
-  <text x="31" y="83" fill="${colors.text}" font-size="26" font-weight="700">${repoCount}</text>
-  <text x="224" y="45" fill="${colors.muted}" font-size="11" letter-spacing="1.1">MOST USED</text>
-  <text x="224" y="83" fill="${colors.cyan}" font-size="20" font-weight="700">${escapeXml(language)}</text>
-  <text x="417" y="45" fill="${colors.muted}" font-size="11" letter-spacing="1.1">PUBLIC STREAK</text>
-  <text x="417" y="83" fill="${colors.violet}" font-size="20" font-weight="700">${streak} days</text>
-  <text x="24" y="145" fill="${colors.muted}" font-size="12" letter-spacing="1.3">LANGUAGE MIX · PUBLIC REPOSITORIES</text>
+  <rect x="1" y="1" width="418" height="338" rx="16" fill="${colors.bg}" stroke="${colors.border}"/>
+  <rect x="12" y="14" width="120" height="76" rx="10" fill="${colors.card}" stroke="${colors.border}"/>
+  <rect x="150" y="14" width="120" height="76" rx="10" fill="${colors.card}" stroke="${colors.border}"/>
+  <rect x="288" y="14" width="120" height="76" rx="10" fill="${colors.card}" stroke="${colors.border}"/>
+  <text x="22" y="39" fill="${colors.muted}" font-size="10" letter-spacing=".8">PUBLIC REPOS</text>
+  <text x="22" y="71" fill="${colors.text}" font-size="23" font-weight="700">${repoCount}</text>
+  <text x="160" y="39" fill="${colors.muted}" font-size="10" letter-spacing=".8">MOST USED</text>
+  <text x="160" y="71" fill="${colors.cyan}" font-size="17" font-weight="700">${escapeXml(language)}</text>
+  <text x="298" y="39" fill="${colors.muted}" font-size="10" letter-spacing=".8">PUBLIC STREAK</text>
+  <text x="298" y="71" fill="${colors.violet}" font-size="17" font-weight="700">${streak} days</text>
+  <text x="18" y="124" fill="${colors.muted}" font-size="10" letter-spacing="1">LANGUAGE MIX · PUBLIC REPOSITORIES</text>
   ${bars.join("\n  ")}
-  <text x="24" y="353" fill="${colors.muted}" font-size="11">Repository language data · streak from public events</text>
+  <text x="18" y="321" fill="${colors.muted}" font-size="9">Repository language data · streak from public events</text>
 </svg>`;
 }
 

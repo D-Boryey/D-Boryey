@@ -43,10 +43,12 @@ static const struct developer me = {
 
 **Languages**
 
+<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/toolkit-dark.svg">
-  <img src="./assets/toolkit-light.svg" alt="Language icon tiles for C, HTML, CSS, JavaScript, Python, and Shell; tool icon tiles for Git, GitHub, and Make" width="100%">
+  <img src="./assets/toolkit-light.svg" alt="Language icon tiles for C, HTML, CSS, JavaScript, Python, and Shell; tool icon tiles for Git, GitHub, and Make" width="420">
 </picture>
+</div>
 
 ## Selected projects
 
@@ -61,8 +63,9 @@ static const struct developer me = {
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-stats-dark.svg">
-  <img src="./assets/profile-stats-light.svg" alt="Public repository count, most-used languages, and public activity streak based on recent GitHub events" width="100%">
+  <img src="./assets/profile-stats-light.svg" alt="Public repository count, most-used languages, and public activity streak based on recent GitHub events" width="420">
 </picture>
+</div>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-snake-dark.svg">
