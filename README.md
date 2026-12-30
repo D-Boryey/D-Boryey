@@ -1,58 +1,119 @@
 <div align="center">
 
-# D-Boryey
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" alt="Dmytro Boryey — C utilities, stack-sorting algorithms, and interactive browser projects" width="100%">
+</picture>
 
-### Developer in training · 42 Lisboa
-
-Building a strong foundation in software engineering through hands-on work in systems programming, algorithms, and the web.
-
-[42 Lisboa portfolio](https://github.com/D-Boryey/42Lisboa) · [Web projects](#selected-projects)
+<p>
+  <a href="#about">ABOUT</a> ·
+  <a href="#toolkit">TOOLKIT</a> ·
+  <a href="#selected-projects">PROJECTS</a> ·
+  <a href="#github-activity">ACTIVITY</a> ·
+  <a href="#recent-activity">RECENT</a> ·
+  <a href="#contact">CONTACT</a>
+</p>
 
 </div>
 
----
-
 ## About
 
-I learn by building: from low-level C utilities and sorting algorithms to interactive browser projects. My work spans the 42 curriculum and independent projects, with a focus on understanding how things work and improving through iteration.
+I build C utilities that recreate familiar library behavior, parse formatted output, and read files one line at a time.<br>
+With `push_swap`, I explore sorting strategies on constrained stacks and measure cost in operations.<br>
+On the web, I make small interactive experiences—from a drawing grid to a player-versus-computer game.<br>
+My projects connect systems fundamentals with hands-on browser experiments.
 
-## Skills & tools
+```c
+struct developer {
+    const char *handle;
+    const char *languages[6];
+    const char *tools[3];
+    const char *featured_projects[3];
+};
 
-**Languages**  
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+static const struct developer me = {
+    .handle = "D-Boryey",
+    .languages = {"C", "HTML", "CSS", "JavaScript", "Python", "Shell"},
+    .tools = {"Git", "GitHub", "Make"},
+    .featured_projects = {"push_swap", "Libft", "Etch-a-Sketch"}
+};
+```
 
-**Tools & practices**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Make](https://img.shields.io/badge/Make-000000?style=flat-square)
+## Toolkit
 
-**Foundations**  
-C programming · pointers and dynamic memory · standard I/O and file descriptors · linked lists and stacks · parsing · sorting and algorithmic complexity · shell scripting · semantic HTML · responsive CSS · DOM manipulation and browser events
+**Languages**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/toolkit-dark.svg">
+  <img src="./assets/toolkit-light.svg" alt="Language icon tiles for C, HTML, CSS, JavaScript, Python, and Shell; tool icon tiles for Git, GitHub, and Make" width="100%">
+</picture>
 
 ## Selected projects
 
-| Project | What it explores |
+| Project | Details |
 |---|---|
-| [**push_swap**](https://github.com/D-Boryey/42Lisboa/tree/main/42Lisboa_Common_Core/push_swap) | Sorting strategies, stack operations, complexity analysis, and benchmarking in C |
-| [**Libft**](https://github.com/D-Boryey/42Lisboa/tree/main/42Lisboa_Common_Core/Libft) | Rebuilding core C library functions, including memory, string, and linked-list utilities |
-| [**ft_printf**](https://github.com/D-Boryey/42Lisboa/tree/main/42Lisboa_Common_Core/ft_printf) | Formatted output, variadic functions, and modular parsing in C |
-| [**get_next_line**](https://github.com/D-Boryey/42Lisboa/tree/main/42Lisboa_Common_Core/get_next_line) | Buffered file reading and memory management in C |
-| [**Etch-a-Sketch**](https://github.com/D-Boryey/Project-Etch-a-Sketch) | Interactive drawing grid built with JavaScript, HTML, and CSS |
-| [**Calculator**](https://github.com/D-Boryey/Project-Calculator) | Browser-based calculator built with JavaScript, HTML, and CSS |
-| [**Rock Paper Scissors**](https://github.com/D-Boryey/Project-Rock-Paper-Scissors) | Interactive JavaScript game and browser UI |
-| [**Landing Page**](https://github.com/D-Boryey/Project-Landing-Page) | Page layout and styling with HTML and CSS |
-| [**Python Modules**](https://github.com/D-Boryey/42Lisboa/tree/main/42Lisboa_Common_Core/Python_Modules) | Python programming exercises from the 42 curriculum |
+| [**push_swap**](https://github.com/D-Boryey/42Lisboa/tree/main/42Lisboa_Common_Core/push_swap) | Sorting integer stacks with multiple strategies and operation-count benchmarking<br>**C · Make** |
+| [**Libft**](https://github.com/D-Boryey/42Lisboa/tree/main/42Lisboa_Common_Core/Libft) | A custom library of standard C and linked-list utilities<br>**C · Make** |
+| [**Etch-a-Sketch**](https://github.com/D-Boryey/Project-Etch-a-Sketch) | A resizable drawing grid with color and clear controls<br>**JavaScript · HTML · CSS** |
+| [**Rock Paper Scissors**](https://github.com/D-Boryey/Project-Rock-Paper-Scissors) | A player-versus-computer game with rounds and score tracking<br>**JavaScript · HTML · CSS** |
 
-## Learning path
+## GitHub activity
 
-- **42 Lisboa:** C and Shell Piscine work, web discovery exercises, and Common Core projects.
-- **The Odin Project:** foundational HTML, CSS, and JavaScript projects.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-stats-dark.svg">
+  <img src="./assets/profile-stats-light.svg" alt="Public repository count, most-used languages, and public activity streak based on recent GitHub events" width="100%">
+</picture>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-snake-dark.svg">
+  <img src="./assets/contribution-snake-light.svg" alt="Animated snake traversing Dmytro Boryey's GitHub contribution calendar" width="100%">
+</picture>
 
-<sub>Always learning, building, and refining.</sub>
+<sub>The streak is calculated from the latest public events (up to 300 events / 90 days). The first successful workflow run replaces the snake placeholder with GitHub's contribution-calendar animation.</sub>
+
+## Recent activity
+
+<!-- recent-activity:start -->
+- 2026-12-18 · Pushed 1 commit to [`D-Boryey/42Lisboa`](https://github.com/D-Boryey/42Lisboa)
+- 2026-12-11 · Pushed 1 commit to [`D-Boryey/42Lisboa`](https://github.com/D-Boryey/42Lisboa)
+- 2026-12-11 · Closed an issue in [`ImTazake/exam02-trainer`](https://github.com/ImTazake/exam02-trainer)
+- 2026-12-11 · Opened an issue in [`ImTazake/exam02-trainer`](https://github.com/ImTazake/exam02-trainer)
+- 2026-12-08 · Pushed 1 commit to [`D-Boryey/42Lisboa`](https://github.com/D-Boryey/42Lisboa)
+<!-- recent-activity:end -->
+
+## Interactive corner
+
+<details>
+  <summary>Explore the C projects</summary>
+
+- [`push_swap`](https://github.com/D-Boryey/42Lisboa/tree/main/42Lisboa_Common_Core/push_swap) compares sorting strategies using two stacks and a fixed operation set.
+- [`Libft`](https://github.com/D-Boryey/42Lisboa/tree/main/42Lisboa_Common_Core/Libft) reimplements C library functions and adds linked-list helpers.
+- [`ft_printf`](https://github.com/D-Boryey/42Lisboa/tree/main/42Lisboa_Common_Core/ft_printf) parses format strings and handles variadic arguments.
+
+</details>
+
+<details>
+  <summary>Quick project quiz</summary>
+
+Which project builds a configurable grid and draws as the pointer moves over it?
+
+<details>
+  <summary>Show the answer</summary>
+
+[Etch-a-Sketch](https://github.com/D-Boryey/Project-Etch-a-Sketch)
+
+</details>
+</details>
+
+## Contact
+
+[GitHub profile](https://github.com/D-Boryey)
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-wave-dark.svg">
+  <img src="./assets/footer-wave-light.svg" alt="Animated cyan and violet wave closing the profile page" width="100%">
+</picture>
+
+</div>

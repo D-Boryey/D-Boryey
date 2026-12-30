@@ -1,0 +1,43 @@
+name: Update profile visuals and activity
+
+on:
+  schedule:
+    - cron: "12 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    concurrency:
+      group: update-profile
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+
+      - name: Generate contribution snake
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: D-Boryey
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            assets/contribution-snake-light.svg?palette=github-light&color_snake=%23007F75&color_dots=%23ebedf0,%23ccece6,%2389d8ca,%2332b9a8,%23007f75
+            assets/contribution-snake-dark.svg?palette=github-dark&color_snake=%2332D6C5&color_dots=%2321262d,%230f4c45,%23177b70,%2332b9a8,%239370FF
+
+      - name: Refresh local profile stats and recent public activity
+        run: node scripts/update-profile.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit changed generated content
+        run: |
+          git add README.md assets/profile-stats-light.svg assets/profile-stats-dark.svg assets/contribution-snake-light.svg assets/contribution-snake-dark.svg
+          if git diff --cached --quiet; then
+            echo "Generated profile content is unchanged."
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "chore: refresh profile activity"
+          git push

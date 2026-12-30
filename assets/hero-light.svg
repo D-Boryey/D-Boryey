@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="title desc">
+  <title id="title">Dmytro Boryey — developer profile</title>
+  <desc id="desc">A light terminal-inspired banner with a typing animation cycling through C utilities, stack-sorting algorithms, and interactive browser projects.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7F9FC"/>
+      <stop offset="1" stop-color="#EAF0F8"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#007F75"/>
+      <stop offset="1" stop-color="#7046C8"/>
+    </linearGradient>
+    <clipPath id="line-one"><rect x="57" y="156" width="0" height="32"><animate attributeName="width" values="0;0;520;520;0;0" keyTimes="0;0.01;0.18;0.27;0.33;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="line-two"><rect x="57" y="156" width="0" height="32"><animate attributeName="width" values="0;0;520;520;0;0" keyTimes="0;0.33;0.34;0.51;0.6;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="line-three"><rect x="57" y="156" width="0" height="32"><animate attributeName="width" values="0;0;520;520;0;0" keyTimes="0;0.66;0.83;0.93;0.99;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+    <style>
+      .cursor { animation: blink 1s steps(2, start) infinite; }
+      @keyframes blink { to { opacity: 0; } }
+    </style>
+  </defs>
+  <rect width="960" height="250" rx="18" fill="url(#background)"/>
+  <rect x="1" y="1" width="958" height="248" rx="17" fill="none" stroke="#CCD6E5"/>
+  <circle cx="34" cy="31" r="5" fill="#C64D47"/>
+  <circle cx="53" cy="31" r="5" fill="#A87320"/>
+  <circle cx="72" cy="31" r="5" fill="#007F75"/>
+  <text x="95" y="35" fill="#53617A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">~/profile — bash</text>
+  <path d="M56 77h28" stroke="#007F75" stroke-width="3" stroke-linecap="round"/>
+  <text x="56" y="121" fill="#152033" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="38" font-weight="700">Dmytro Boryey</text>
+  <text x="56" y="183" fill="#007F75" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19">$</text>
+  <text x="78" y="183" fill="#53617A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19"> </text>
+  <text x="91" y="183" fill="#27354B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" textLength="440" lengthAdjust="spacingAndGlyphs" clip-path="url(#line-one)">C utilities · memory · parsing</text>
+  <text x="91" y="183" fill="#27354B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" textLength="440" lengthAdjust="spacingAndGlyphs" clip-path="url(#line-two)">Stack sorting · strategies · operations</text>
+  <text x="91" y="183" fill="#27354B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" textLength="440" lengthAdjust="spacingAndGlyphs" clip-path="url(#line-three)">Interactive grids · browser experiments</text>
+  <rect class="cursor" x="540" y="163" width="9" height="23" rx="1" fill="url(#accent)"/>
+  <text x="56" y="221" fill="#53617A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">C  /  42 LISBOA  /  WEB PROJECTS</text>
+  <path d="M727 196c45-28 91-28 137 0" fill="none" stroke="#007F75" stroke-opacity=".3" stroke-width="2"/>
+  <path d="M748 211c38-24 77-24 115 0" fill="none" stroke="#7046C8" stroke-opacity=".45" stroke-width="2"/>
+</svg>

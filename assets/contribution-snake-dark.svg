@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" role="img" aria-labelledby="title desc">
+  <title id="title">Contribution snake awaits its first generation</title>
+  <desc id="desc">The scheduled GitHub Actions workflow generates the contribution snake after it is run once.</desc>
+  <rect x="1" y="1" width="898" height="108" rx="14" fill="#0B1220" stroke="#28354D"/>
+  <text x="28" y="45" fill="#F7F9FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">Contribution snake</text>
+  <text x="28" y="73" fill="#94A3BB" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Run “Update profile visuals and activity” once to generate the calendar animation.</text>
+  <g fill="#26334A">
+    <rect x="660" y="30" width="11" height="11" rx="2"/><rect x="677" y="30" width="11" height="11" rx="2"/><rect x="694" y="30" width="11" height="11" rx="2"/><rect x="711" y="30" width="11" height="11" rx="2"/><rect x="728" y="30" width="11" height="11" rx="2"/><rect x="745" y="30" width="11" height="11" rx="2"/><rect x="762" y="30" width="11" height="11" rx="2"/><rect x="779" y="30" width="11" height="11" rx="2"/><rect x="796" y="30" width="11" height="11" rx="2"/><rect x="813" y="30" width="11" height="11" rx="2"/>
+    <rect x="660" y="47" width="11" height="11" rx="2"/><rect x="677" y="47" width="11" height="11" rx="2"/><rect x="694" y="47" width="11" height="11" rx="2"/><rect x="711" y="47" width="11" height="11" rx="2"/><rect x="728" y="47" width="11" height="11" rx="2"/><rect x="745" y="47" width="11" height="11" rx="2"/><rect x="762" y="47" width="11" height="11" rx="2"/><rect x="779" y="47" width="11" height="11" rx="2"/><rect x="796" y="47" width="11" height="11" rx="2"/><rect x="813" y="47" width="11" height="11" rx="2"/>
+    <rect x="660" y="64" width="11" height="11" rx="2"/><rect x="677" y="64" width="11" height="11" rx="2"/><rect x="694" y="64" width="11" height="11" rx="2"/><rect x="711" y="64" width="11" height="11" rx="2"/><rect x="728" y="64" width="11" height="11" rx="2"/><rect x="745" y="64" width="11" height="11" rx="2"/><rect x="762" y="64" width="11" height="11" rx="2"/><rect x="779" y="64" width="11" height="11" rx="2"/><rect x="796" y="64" width="11" height="11" rx="2"/><rect x="813" y="64" width="11" height="11" rx="2"/>
+  </g>
+  <path d="M665 52h34c9 0 9 17 18 17h34c9 0 9-17 18-17h27" fill="none" stroke="#32D6C5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 5">
+    <animate attributeName="stroke-dashoffset" from="0" to="-38" dur="2.2s" repeatCount="indefinite"/>
+  </path>
+</svg>

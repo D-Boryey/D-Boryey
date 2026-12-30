@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="372" viewBox="0 0 600 372" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub profile stats</title>
+  <desc id="desc">10 public repositories. Most-used language: C. Current public activity streak: 0 days.</desc>
+  <rect x="1" y="1" width="598" height="370" rx="16" fill="#0B1220" stroke="#28354D"/>
+  <rect x="18" y="18" width="178" height="92" rx="12" fill="#121C31" stroke="#28354D"/>
+  <rect x="211" y="18" width="178" height="92" rx="12" fill="#121C31" stroke="#28354D"/>
+  <rect x="404" y="18" width="178" height="92" rx="12" fill="#121C31" stroke="#28354D"/>
+  <text x="31" y="45" fill="#94A3BB" font-size="11" letter-spacing="1.1">PUBLIC REPOS</text>
+  <text x="31" y="83" fill="#F7F9FC" font-size="26" font-weight="700">10</text>
+  <text x="224" y="45" fill="#94A3BB" font-size="11" letter-spacing="1.1">MOST USED</text>
+  <text x="224" y="83" fill="#32D6C5" font-size="20" font-weight="700">C</text>
+  <text x="417" y="45" fill="#94A3BB" font-size="11" letter-spacing="1.1">PUBLIC STREAK</text>
+  <text x="417" y="83" fill="#9370FF" font-size="20" font-weight="700">0 days</text>
+  <text x="24" y="145" fill="#94A3BB" font-size="12" letter-spacing="1.3">LANGUAGE MIX · PUBLIC REPOSITORIES</text>
+  <text x="24" y="184" fill="#F7F9FC" font-size="14">C</text>
+<rect x="140" y="170" width="350" height="11" rx="5.5" fill="#26334A"/>
+<rect x="140" y="170" width="203" height="11" rx="5.5" fill="#32D6C5"/>
+<text x="510" y="184" fill="#94A3BB" font-size="13">58%</text>
+  <text x="24" y="217" fill="#F7F9FC" font-size="14">HTML</text>
+<rect x="140" y="203" width="350" height="11" rx="5.5" fill="#26334A"/>
+<rect x="140" y="203" width="77" height="11" rx="5.5" fill="#9370FF"/>
+<text x="510" y="217" fill="#94A3BB" font-size="13">22%</text>
+  <text x="24" y="250" fill="#F7F9FC" font-size="14">CSS</text>
+<rect x="140" y="236" width="350" height="11" rx="5.5" fill="#26334A"/>
+<rect x="140" y="236" width="35" height="11" rx="5.5" fill="#32D6C5"/>
+<text x="510" y="250" fill="#94A3BB" font-size="13">10%</text>
+  <text x="24" y="283" fill="#F7F9FC" font-size="14">Python</text>
+<rect x="140" y="269" width="350" height="11" rx="5.5" fill="#26334A"/>
+<rect x="140" y="269" width="18" height="11" rx="5.5" fill="#9370FF"/>
+<text x="510" y="283" fill="#94A3BB" font-size="13">5%</text>
+  <text x="24" y="316" fill="#F7F9FC" font-size="14">JavaScript</text>
+<rect x="140" y="302" width="350" height="11" rx="5.5" fill="#26334A"/>
+<rect x="140" y="302" width="11" height="11" rx="5.5" fill="#32D6C5"/>
+<text x="510" y="316" fill="#94A3BB" font-size="13">3%</text>
+  <text x="24" y="353" fill="#94A3BB" font-size="11">Repository language data · streak from public events</text>
+</svg>

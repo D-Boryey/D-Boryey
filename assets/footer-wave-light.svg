@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="92" viewBox="0 0 960 92" role="img" aria-labelledby="title">
+  <title id="title">Animated teal and violet terminal wave</title>
+  <path d="M0 42 C160 4 320 80 480 42 S800 4 960 42" fill="none" stroke="#007F75" stroke-opacity=".75" stroke-width="3">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0 42 C160 4 320 80 480 42 S800 4 960 42;M0 42 C160 80 320 4 480 42 S800 80 960 42;M0 42 C160 4 320 80 480 42 S800 4 960 42"/>
+  </path>
+  <path d="M0 58 C160 20 320 96 480 58 S800 20 960 58" fill="none" stroke="#7046C8" stroke-opacity=".7" stroke-width="2">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite" values="M0 58 C160 20 320 96 480 58 S800 20 960 58;M0 58 C160 96 320 20 480 58 S800 96 960 58;M0 58 C160 20 320 96 480 58 S800 20 960 58"/>
+  </path>
+</svg>
