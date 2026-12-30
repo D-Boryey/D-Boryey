@@ -29,7 +29,7 @@ I learn by building: from low-level C utilities and sorting algorithms to intera
 **Tools & practices**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Make](https://img.shields.io/badge/Make- build?style=flat-square&logo=gnu&logoColor=white)
+![Make](https://img.shields.io/badge/Make-000000?style=flat-square)
 
 **Foundations**  
 C programming · pointers and dynamic memory · standard I/O and file descriptors · linked lists and stacks · parsing · sorting and algorithmic complexity · shell scripting · semantic HTML · responsive CSS · DOM manipulation and browser events
