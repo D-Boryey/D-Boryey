@@ -83,11 +83,11 @@ static const struct developer me = {
 ## Recent activity
 
 <!-- recent-activity:start -->
-- 2026-12-18 · Pushed 1 commit to [`D-Boryey/42Lisboa`](https://github.com/D-Boryey/42Lisboa)
-- 2026-12-11 · Pushed 1 commit to [`D-Boryey/42Lisboa`](https://github.com/D-Boryey/42Lisboa)
-- 2026-12-11 · Closed an issue in [`ImTazake/exam02-trainer`](https://github.com/ImTazake/exam02-trainer)
-- 2026-12-11 · Opened an issue in [`ImTazake/exam02-trainer`](https://github.com/ImTazake/exam02-trainer)
-- 2026-12-08 · Pushed 1 commit to [`D-Boryey/42Lisboa`](https://github.com/D-Boryey/42Lisboa)
+- 2026-12-30 · Pushed 1 commit to [`D-Boryey/D-Boryey`](https://github.com/D-Boryey/D-Boryey)
+- 2026-12-30 · Pushed 1 commit to [`D-Boryey/D-Boryey`](https://github.com/D-Boryey/D-Boryey)
+- 2026-12-30 · Pushed 1 commit to [`D-Boryey/42Lisboa`](https://github.com/D-Boryey/42Lisboa)
+- 2026-12-30 · Pushed 1 commit to [`D-Boryey/42Lisboa`](https://github.com/D-Boryey/42Lisboa)
+- 2026-12-30 · Pushed 1 commit to [`D-Boryey/D-Boryey`](https://github.com/D-Boryey/D-Boryey)
 <!-- recent-activity:end -->
 
 ## Interactive corner
