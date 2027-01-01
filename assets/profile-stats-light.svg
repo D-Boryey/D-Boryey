@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="340" viewBox="0 0 420 340" role="img" aria-labelledby="title desc">
   <title id="title">GitHub profile stats</title>
-  <desc id="desc">10 public repositories. Most-used language: C. Current public activity streak: 2 days.</desc>
+  <desc id="desc">10 public repositories. Most-used language: C. Current public activity streak: 0 days.</desc>
   <rect x="1" y="1" width="418" height="338" rx="16" fill="#F7F9FC" stroke="#CCD6E5"/>
   <rect x="12" y="14" width="120" height="76" rx="10" fill="#FFFFFF" stroke="#CCD6E5"/>
   <rect x="150" y="14" width="120" height="76" rx="10" fill="#FFFFFF" stroke="#CCD6E5"/>
@@ -10,7 +10,7 @@
   <text x="160" y="39" fill="#53617A" font-size="11" letter-spacing=".5">MOST USED</text>
   <text x="160" y="71" fill="#007F75" font-size="17" font-weight="700">C</text>
   <text x="298" y="39" fill="#53617A" font-size="10" letter-spacing=".3">PUBLIC STREAK</text>
-  <text x="298" y="71" fill="#7046C8" font-size="17" font-weight="700">2 days</text>
+  <text x="298" y="71" fill="#7046C8" font-size="17" font-weight="700">0 days</text>
   <text x="18" y="124" fill="#53617A" font-size="12" letter-spacing=".7">LANGUAGE MIX · PUBLIC REPOSITORIES</text>
   <text x="18" y="156" fill="#152033" font-size="14">C</text>
 <rect x="100" y="143" width="230" height="10" rx="5" fill="#E5EAF2"/>
